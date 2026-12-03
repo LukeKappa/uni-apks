@@ -1,0 +1,5 @@
+[Instagram]
+apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
+
+[Instagram.patches]
+"github:SysAdminDoc/HushGram" = ["Pure black dark mode"]
