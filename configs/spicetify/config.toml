@@ -1,0 +1,5 @@
+[Spotify]
+apkmirror-dlurl = "https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts"
+
+[Spotify.patches]
+"github:spicetify/morphe-patches" = []
