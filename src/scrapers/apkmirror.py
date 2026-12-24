@@ -150,7 +150,7 @@ class APKMirrorScraper(BaseScraper):
         raise _NotHostedError
 
     def _release_html(self, url: str, version: str) -> str:
-        clean_ver = version.partition("-")[0]
+        clean_ver = version.partition("-")[0].strip()
         wanted = [version] if clean_ver == version or _NON_STABLE_RE.search(version) else [version, clean_ver]
         release_url = next((self._release_urls[v] for v in wanted if v in self._release_urls), None) or _match_release(self._release_urls.values(), wanted)
         if release_url is None:

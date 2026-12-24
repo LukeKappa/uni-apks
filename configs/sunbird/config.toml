@@ -1,0 +1,5 @@
+[Discord]
+apkmirror-dlurl = "https://www.apkmirror.com/apk/discord-inc/discord-chat-for-gamers"
+
+[Discord.patches]
+"github:sunbird-tools/morphe-patches" = []

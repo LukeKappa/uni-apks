@@ -17,6 +17,7 @@ Here you will find all patch source brands supported in this repository, along w
 | `Piko` | [crimera/piko](https://github.com/crimera/piko) | [![All Releases](https://img.shields.io/badge/All-Releases-4500FF?style=flat-square&logo=android&logoColor=%23FFFFFF)](https://github.com/LukeKappa/uni-apks/releases?q=-piko&expanded=true) | [View apps](piko/README.md) |
 | `HushGram` | [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram) | [![All Releases](https://img.shields.io/badge/All-Releases-4500FF?style=flat-square&logo=android&logoColor=%23FFFFFF)](https://github.com/LukeKappa/uni-apks/releases?q=-hushgram&expanded=true) | [View apps](hushgram/README.md) |
 | `Spicetify` | [spicetify/morphe-patches](https://github.com/spicetify/morphe-patches) | [![All Releases](https://img.shields.io/badge/All-Releases-4500FF?style=flat-square&logo=android&logoColor=%23FFFFFF)](https://github.com/LukeKappa/uni-apks/releases?q=-spicetify&expanded=true) | [View apps](spicetify/README.md) |
+| `Sunbird` | [sunbird-tools/morphe-patches](https://github.com/sunbird-tools/morphe-patches) | [![All Releases](https://img.shields.io/badge/All-Releases-4500FF?style=flat-square&logo=android&logoColor=%23FFFFFF)](https://github.com/LukeKappa/uni-apks/releases?q=-sunbird&expanded=true) | [View apps](sunbird/README.md) |
 
 ---
 
