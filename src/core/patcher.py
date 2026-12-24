@@ -60,9 +60,9 @@ def _parse_versions_output(output: str) -> list[str]:
     block = output.partition(marker)[2].partition("\n\n")[0]
     versions: list[str] = []
     for line in block.splitlines():
-        parts = line.split()
-        if parts:
-            versions.append(parts[0])
+        ver = re.sub(r"\s*\([^)]*\)\s*$", "", line).strip()
+        if ver:
+            versions.append(ver)
     return versions
 
 def _extract_version_code(output: str, version: str, arch: str) -> str | None:
